@@ -1,0 +1,8 @@
+scapy
+flask
+scikit-learn
+requests
+sqlite3
+ipaddress
+smtplib
+

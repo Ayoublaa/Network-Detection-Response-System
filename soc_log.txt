@@ -1,0 +1,17 @@
+{"timestamp": "2026-03-23T18:22:36.622646", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:22:47.411777", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:23:00.208178", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:23:13.073096", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:23:25.932945", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:23:28.837196", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:26:09.009489", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:26:19.562237", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:26:32.287176", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:26:41.625746", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:26:42.714164", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:26:44.432955", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:29:25.775520", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:56:21.933609", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:56:32.454646", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:56:44.743549", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
+{"timestamp": "2026-03-23T18:56:57.237275", "ip": "192.168.1.5", "mac": "BC:09:1B:0D:64:3E", "status": "⚠️ Inconnu", "known": false, "blocked": false, "whitelist_cidr": []}
