@@ -1,4 +1,4 @@
-# NDR Enterprise - Project Summary (ChatGPT prompt)
+# NDR Enterprise - Project Summary 
 
 ## Contexte
 Ceci est un outil de détection réseau, anomalies et réponse (NDR) conçu pour un usage local / laboratoire, codé en Python (Flask + Scapy + SQLite).
